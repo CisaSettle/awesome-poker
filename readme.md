@@ -45,6 +45,7 @@ Maintained by [PokerWorks](https://pokerworks.io) as a community resource. Inclu
 - [PyPokerEngine](https://github.com/ishikota/PyPokerEngine) - Python engine for building, testing, and benchmarking poker agents.
 - [poker-ts](https://github.com/claudijo/poker-ts) - TypeScript table model for running Texas Hold'em games.
 - [clubs](https://github.com/fschlatt/clubs) - Python engine for arbitrary community-card poker variants.
+- [BluffKing](https://github.com/CisaSettle/bluffking) - Rust poker engine, mental-poker verifiable dealing, and postflop CFR solver behind [bluffking.ai](https://bluffking.ai/), a free no-real-money browser site for Texas Hold'em with AI practice and real-player tables ([中文介绍](https://bluffking.ai/zh/product/poker/)).
 
 ## Solvers
 
